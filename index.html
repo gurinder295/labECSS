@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SVG Bar Chart | COMP2081</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <main>
+        <h1>Animated Bar Chart</h1>
+        <p>Click and hold the bar to see the progress.</p>
+
+        <svg viewBox="0 0 500 150">
+
+            <!-- Background rectangle -->
+            <rect x="25" y="25" width="450" height="100"
+                  rx="10" fill="#1e293b" />
+
+            <!-- Animated bar -->
+            <rect id="bar" x="25" y="25" width="0"
+                  height="100" rx="10" fill="#f97316" />
+
+            <!-- Percentage label -->
+            <text x="250" y="92" text-anchor="middle"
+                  fill="white" font-size="55">75%</text>
+
+        </svg>
+    </main>
+
+    <script src="js/charts.js"></script>
+</body>
+</html>
